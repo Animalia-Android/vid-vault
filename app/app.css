@@ -1,8 +1,26 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-sans:
+    'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+  /* A single custom color */
+  --color-custom-red: #e00256;
+
+  /* A custom color with shades */
+  --color-primary-100: #b2d8d8;
+  --color-primary-300: #66b2b2;
+  --color-primary-500: #008080;
+  --color-primary-700: #004c4c;
+
+  /*Vid Vault Color schemce */
+  --color-vault-black: #0f1215;
+  --color-vault-gray: #2e2e2e;
+  --color-vault-gold: #d4af37;
+  --color-vault-red: #8b1e1e;
+  --color-vault-olive: #6b6d4e;
+  --color-vault-silver: #c0c0c0;
 }
 
 html,
