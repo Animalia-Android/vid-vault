@@ -30,11 +30,11 @@ export default function Sidebar() {
       }`}
     >
       <div className="flex items-center justify-between px-4 py-4 font-semibold tracking-tight">
-        {/* {!isCollapsed && (
+        {!isCollapsed && (
           <Link to="/" className="hover:opacity-90">
             VidVault
           </Link>
-        )} */}
+        )}
         <button
           onClick={toggleSidebar}
           className="p-1 rounded hover:bg-white/10 ml-auto"

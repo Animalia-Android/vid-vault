@@ -7,7 +7,7 @@ export default [
     route('home', 'routes/home.tsx'),
     route('library', 'routes/library.tsx'),
     route('vault', 'routes/vault.tsx'),
-    route('upload', 'routes/upload.tsx'),
+    route('uploads', 'routes/uploads.tsx'),
     route('folders', 'routes/folders.tsx'),
     route('search', 'routes/search.tsx'),
   ]),

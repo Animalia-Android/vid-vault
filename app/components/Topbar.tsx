@@ -113,7 +113,7 @@ export default function Topbar({
               title="Upload"
             >
               <Upload className="h-4 w-4" />
-              <span className="hidden md:inline">Upload</span>
+              <span className="hidden md:inline">Uploads</span>
             </button>
 
             <button
